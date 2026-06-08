@@ -1,0 +1,48 @@
+{
+  "plan_id": "MXX",
+  "name": "Milestone name",
+  "framework_version": "0.7.0",
+  "mode": "guided",
+  "change_type": "payload-structural",
+  "current_checkpoint": "A",
+  "developer_approval": null,
+  "branch": "feature/mxx-short-name",
+  "project": {
+    "short_name": "",
+    "working_repo": "",
+    "payload": true
+  },
+  "flags": {
+    "schema_change": false,
+    "seed_change": false,
+    "destructive": false,
+    "framework_change": false
+  },
+  "checkpoints": {
+    "A": {
+      "status": "pending",
+      "developer_approval": null,
+      "allowed_files": [],
+      "required_skills": [],
+      "required_agents": [],
+      "verify_gates": [],
+      "notes": ""
+    }
+  },
+  "reviewers": {
+    "framework_auditor": {
+      "required": true,
+      "status": "pending",
+      "result": null
+    }
+  },
+  "handoff_required": true,
+  "scorecard": {
+    "plan_corrections": 0,
+    "stop_violations": 0,
+    "skills_missed": 0,
+    "process_violations": 0,
+    "reviewer_catches": 0,
+    "escaped_defects": 0
+  }
+}
